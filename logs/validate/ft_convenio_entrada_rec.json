@@ -1,6 +1,6 @@
 {
   "version": "4.16.6",
-  "time": 7.717,
+  "time": 2.665,
   "errors": [],
   "tasks": [
     {
@@ -105,13 +105,13 @@
         "hashing": "md5",
         "compression": "gz",
         "stats": {
-          "hash": "dea4ba75e8c5e83cb1301cf75a24a916",
-          "bytes": 793689,
+          "hash": "4bc5706ce99e90357ebfe210815197bf",
+          "bytes": 265509,
           "fields": 5,
-          "rows": 109967
+          "rows": 34113
         }
       },
-      "time": 7.717,
+      "time": 2.665,
       "scope": [
         "hash-count-error",
         "byte-count-error",
@@ -133,16 +133,97 @@
         "unique-error"
       ],
       "partial": false,
-      "errors": [],
+      "errors": [
+        {
+          "cells": [
+            "id_convenio",
+            "id_classifica_rec",
+            "dt_registro_receita",
+            "ano_particao",
+            "vr_arrecadado"
+          ],
+          "rowNumber": 4532,
+          "rowPosition": 4533,
+          "code": "foreign-key-error",
+          "name": "ForeignKey Error",
+          "tags": [
+            "#table",
+            "#row"
+          ],
+          "note": "not found in the lookup table",
+          "message": "Row at position \"4533\" violates the foreign key: not found in the lookup table",
+          "description": "Values in the foreign key fields should exist in the reference table"
+        },
+        {
+          "cells": [
+            "id_convenio",
+            "id_classifica_rec",
+            "dt_registro_receita",
+            "ano_particao",
+            "vr_arrecadado"
+          ],
+          "rowNumber": 4533,
+          "rowPosition": 4534,
+          "code": "foreign-key-error",
+          "name": "ForeignKey Error",
+          "tags": [
+            "#table",
+            "#row"
+          ],
+          "note": "not found in the lookup table",
+          "message": "Row at position \"4534\" violates the foreign key: not found in the lookup table",
+          "description": "Values in the foreign key fields should exist in the reference table"
+        },
+        {
+          "cells": [
+            "id_convenio",
+            "id_classifica_rec",
+            "dt_registro_receita",
+            "ano_particao",
+            "vr_arrecadado"
+          ],
+          "rowNumber": 6518,
+          "rowPosition": 6519,
+          "code": "foreign-key-error",
+          "name": "ForeignKey Error",
+          "tags": [
+            "#table",
+            "#row"
+          ],
+          "note": "not found in the lookup table",
+          "message": "Row at position \"6519\" violates the foreign key: not found in the lookup table",
+          "description": "Values in the foreign key fields should exist in the reference table"
+        },
+        {
+          "cells": [
+            "id_convenio",
+            "id_classifica_rec",
+            "dt_registro_receita",
+            "ano_particao",
+            "vr_arrecadado"
+          ],
+          "rowNumber": 9192,
+          "rowPosition": 9193,
+          "code": "foreign-key-error",
+          "name": "ForeignKey Error",
+          "tags": [
+            "#table",
+            "#row"
+          ],
+          "note": "not found in the lookup table",
+          "message": "Row at position \"9193\" violates the foreign key: not found in the lookup table",
+          "description": "Values in the foreign key fields should exist in the reference table"
+        }
+      ],
       "stats": {
-        "errors": 0
+        "errors": 4
       },
-      "valid": true
+      "valid": false
     }
   ],
   "stats": {
-    "errors": 0,
+    "errors": 4,
     "tasks": 1
   },
-  "valid": true
+  "valid": false
 }

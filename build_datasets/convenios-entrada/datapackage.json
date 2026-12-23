@@ -1300,7 +1300,7 @@
       "profile": "tabular-data-resource",
       "validation": {
         "version": "4.16.6",
-        "time": 3.281,
+        "time": 2.905,
         "errors": [],
         "tasks": [
           {
@@ -1533,13 +1533,13 @@
               "hashing": "md5",
               "compression": "gz",
               "stats": {
-                "hash": "754a3cd79c97d3bc10385d91c069c7f8",
-                "bytes": 107540,
+                "hash": "722ccae41f7220b44d65e5b3155531a0",
+                "bytes": 57649,
                 "fields": 12,
-                "rows": 7225
+                "rows": 3327
               }
             },
-            "time": 3.281,
+            "time": 2.905,
             "scope": [
               "hash-count-error",
               "byte-count-error",
@@ -1826,7 +1826,7 @@
       "profile": "tabular-data-resource",
       "validation": {
         "version": "4.16.6",
-        "time": 142.95,
+        "time": 141.727,
         "errors": [],
         "tasks": [
           {
@@ -2078,13 +2078,13 @@
               "hashing": "md5",
               "compression": "gz",
               "stats": {
-                "hash": "ad86a422ac95ff02e1910cbc295540eb",
-                "bytes": 11038666,
+                "hash": "22f72462a7c854360afc8f7117d03636",
+                "bytes": 13126908,
                 "fields": 15,
-                "rows": 800970
+                "rows": 765166
               }
             },
-            "time": 142.95,
+            "time": 141.727,
             "scope": [
               "hash-count-error",
               "byte-count-error",
@@ -2224,7 +2224,7 @@
       "profile": "tabular-data-resource",
       "validation": {
         "version": "4.16.6",
-        "time": 7.717,
+        "time": 2.665,
         "errors": [],
         "tasks": [
           {
@@ -2329,13 +2329,13 @@
               "hashing": "md5",
               "compression": "gz",
               "stats": {
-                "hash": "dea4ba75e8c5e83cb1301cf75a24a916",
-                "bytes": 793689,
+                "hash": "4bc5706ce99e90357ebfe210815197bf",
+                "bytes": 265509,
                 "fields": 5,
-                "rows": 109967
+                "rows": 34113
               }
             },
-            "time": 7.717,
+            "time": 2.665,
             "scope": [
               "hash-count-error",
               "byte-count-error",
@@ -2357,18 +2357,99 @@
               "unique-error"
             ],
             "partial": false,
-            "errors": [],
+            "errors": [
+              {
+                "cells": [
+                  "id_convenio",
+                  "id_classifica_rec",
+                  "dt_registro_receita",
+                  "ano_particao",
+                  "vr_arrecadado"
+                ],
+                "rowNumber": 4532,
+                "rowPosition": 4533,
+                "code": "foreign-key-error",
+                "name": "ForeignKey Error",
+                "tags": [
+                  "#table",
+                  "#row"
+                ],
+                "note": "not found in the lookup table",
+                "message": "Row at position \"4533\" violates the foreign key: not found in the lookup table",
+                "description": "Values in the foreign key fields should exist in the reference table"
+              },
+              {
+                "cells": [
+                  "id_convenio",
+                  "id_classifica_rec",
+                  "dt_registro_receita",
+                  "ano_particao",
+                  "vr_arrecadado"
+                ],
+                "rowNumber": 4533,
+                "rowPosition": 4534,
+                "code": "foreign-key-error",
+                "name": "ForeignKey Error",
+                "tags": [
+                  "#table",
+                  "#row"
+                ],
+                "note": "not found in the lookup table",
+                "message": "Row at position \"4534\" violates the foreign key: not found in the lookup table",
+                "description": "Values in the foreign key fields should exist in the reference table"
+              },
+              {
+                "cells": [
+                  "id_convenio",
+                  "id_classifica_rec",
+                  "dt_registro_receita",
+                  "ano_particao",
+                  "vr_arrecadado"
+                ],
+                "rowNumber": 6518,
+                "rowPosition": 6519,
+                "code": "foreign-key-error",
+                "name": "ForeignKey Error",
+                "tags": [
+                  "#table",
+                  "#row"
+                ],
+                "note": "not found in the lookup table",
+                "message": "Row at position \"6519\" violates the foreign key: not found in the lookup table",
+                "description": "Values in the foreign key fields should exist in the reference table"
+              },
+              {
+                "cells": [
+                  "id_convenio",
+                  "id_classifica_rec",
+                  "dt_registro_receita",
+                  "ano_particao",
+                  "vr_arrecadado"
+                ],
+                "rowNumber": 9192,
+                "rowPosition": 9193,
+                "code": "foreign-key-error",
+                "name": "ForeignKey Error",
+                "tags": [
+                  "#table",
+                  "#row"
+                ],
+                "note": "not found in the lookup table",
+                "message": "Row at position \"9193\" violates the foreign key: not found in the lookup table",
+                "description": "Values in the foreign key fields should exist in the reference table"
+              }
+            ],
             "stats": {
-              "errors": 0
+              "errors": 4
             },
-            "valid": true
+            "valid": false
           }
         ],
         "stats": {
-          "errors": 0,
+          "errors": 4,
           "tasks": 1
         },
-        "valid": true
+        "valid": false
       }
     },
     {
@@ -2542,7 +2623,7 @@
       "profile": "tabular-data-resource",
       "validation": {
         "version": "4.16.6",
-        "time": 0.39,
+        "time": 0.26,
         "errors": [],
         "tasks": [
           {
@@ -2715,13 +2796,13 @@
               "hashing": "md5",
               "compression": "gz",
               "stats": {
-                "hash": "b0bfcb6316e7e3d920c2a13f796e9211",
-                "bytes": 321560,
+                "hash": "fd240df01f9b001c5c47f1062048b319",
+                "bytes": 172678,
                 "fields": 13,
-                "rows": 2731
+                "rows": 1679
               }
             },
-            "time": 0.39,
+            "time": 0.26,
             "scope": [
               "hash-count-error",
               "byte-count-error",
@@ -2836,7 +2917,7 @@
       "profile": "tabular-data-resource",
       "validation": {
         "version": "4.16.6",
-        "time": 51.702,
+        "time": 51.737,
         "errors": [],
         "tasks": [
           {
@@ -2917,13 +2998,13 @@
               "hashing": "md5",
               "compression": "gz",
               "stats": {
-                "hash": "5a99821be1af26e8b5e4222cf27ae58b",
-                "bytes": 25622979,
+                "hash": "765e19665f665a3a69b950d4452caf55",
+                "bytes": 25620798,
                 "fields": 4,
-                "rows": 1475265
+                "rows": 1475498
               }
             },
-            "time": 51.702,
+            "time": 51.737,
             "scope": [
               "hash-count-error",
               "byte-count-error",
@@ -3236,7 +3317,7 @@
       "profile": "tabular-data-resource",
       "validation": {
         "version": "4.16.6",
-        "time": 1.936,
+        "time": 1.069,
         "errors": [],
         "tasks": [
           {
@@ -3363,13 +3444,13 @@
               "hashing": "md5",
               "compression": "gz",
               "stats": {
-                "hash": "1137e1da400dc7bf5151c6857ba0f09e",
-                "bytes": 1532000,
+                "hash": "7311fb6256eb78564d2a284bec2bac49",
+                "bytes": 798742,
                 "fields": 8,
-                "rows": 33343
+                "rows": 17034
               }
             },
-            "time": 1.936,
+            "time": 1.069,
             "scope": [
               "hash-count-error",
               "byte-count-error",
@@ -3481,7 +3562,7 @@
       "profile": "tabular-data-resource",
       "validation": {
         "version": "4.16.6",
-        "time": 0.312,
+        "time": 0.227,
         "errors": [],
         "tasks": [
           {
@@ -3559,13 +3640,13 @@
               "hashing": "md5",
               "compression": "gz",
               "stats": {
-                "hash": "94f9bfdb83e706bfea2bc3c1e7b48970",
-                "bytes": 1561,
+                "hash": "ede3336d2fd11bc8ca0072b82922106e",
+                "bytes": 122,
                 "fields": 2,
-                "rows": 539
+                "rows": 16
               }
             },
-            "time": 0.312,
+            "time": 0.227,
             "scope": [
               "hash-count-error",
               "byte-count-error",
@@ -3695,7 +3776,7 @@
       "profile": "tabular-data-resource",
       "validation": {
         "version": "4.16.6",
-        "time": 0.571,
+        "time": 0.362,
         "errors": [],
         "tasks": [
           {
@@ -3791,13 +3872,13 @@
               "hashing": "md5",
               "compression": "gz",
               "stats": {
-                "hash": "d55fb789598e2138d4e459eda7c6f855",
-                "bytes": 215953,
+                "hash": "2b6c9e5ba9b33825ca3cd0fbad38e048",
+                "bytes": 107480,
                 "fields": 5,
-                "rows": 4736
+                "rows": 2390
               }
             },
-            "time": 0.571,
+            "time": 0.362,
             "scope": [
               "hash-count-error",
               "byte-count-error",
@@ -4035,7 +4116,7 @@
       "profile": "tabular-data-resource",
       "validation": {
         "version": "4.16.6",
-        "time": 3.047,
+        "time": 2.869,
         "errors": [],
         "tasks": [
           {
@@ -4237,13 +4318,13 @@
               "hashing": "md5",
               "compression": "gz",
               "stats": {
-                "hash": "1502c78cdb9f7654172327f0b008a148",
-                "bytes": 36399,
+                "hash": "4027cda323dda4fc394d19c0adbd1de0",
+                "bytes": 22486,
                 "fields": 9,
-                "rows": 2463
+                "rows": 1679
               }
             },
-            "time": 3.047,
+            "time": 2.869,
             "scope": [
               "hash-count-error",
               "byte-count-error",
@@ -4343,7 +4424,7 @@
       "profile": "tabular-data-resource",
       "validation": {
         "version": "4.16.6",
-        "time": 0.043,
+        "time": 0.03,
         "errors": [],
         "tasks": [
           {
@@ -4409,13 +4490,13 @@
               "hashing": "md5",
               "compression": "gz",
               "stats": {
-                "hash": "9c9f5b0cb39ac8c4ce257035f770a4c5",
-                "bytes": 1325,
+                "hash": "d6e691453756dc52848bc17884caa095",
+                "bytes": 1321,
                 "fields": 3,
-                "rows": 54
+                "rows": 53
               }
             },
-            "time": 0.043,
+            "time": 0.03,
             "scope": [
               "hash-count-error",
               "byte-count-error",
@@ -4516,7 +4597,7 @@
       "profile": "tabular-data-resource",
       "validation": {
         "version": "4.16.6",
-        "time": 0.556,
+        "time": 0.31,
         "errors": [],
         "tasks": [
           {
@@ -4583,13 +4664,13 @@
               "hashing": "md5",
               "compression": "gz",
               "stats": {
-                "hash": "111fa755b36d4b668bef488c1ad0ba2d",
-                "bytes": 282673,
+                "hash": "7d885025897ab0b0fd6276dc7d7f427e",
+                "bytes": 143767,
                 "fields": 3,
-                "rows": 15299
+                "rows": 7560
               }
             },
-            "time": 0.556,
+            "time": 0.31,
             "scope": [
               "hash-count-error",
               "byte-count-error",
@@ -4685,7 +4766,7 @@
       "profile": "tabular-data-resource",
       "validation": {
         "version": "4.16.6",
-        "time": 0.081,
+        "time": 0.08,
         "errors": [],
         "tasks": [
           {
@@ -4747,13 +4828,13 @@
               "hashing": "md5",
               "compression": "gz",
               "stats": {
-                "hash": "33b6b907edcb5df2543157f9a867b242",
-                "bytes": 24330,
+                "hash": "8c8d5cc87aedc8ccdb7464254c382ca1",
+                "bytes": 24649,
                 "fields": 3,
                 "rows": 1652
               }
             },
-            "time": 0.081,
+            "time": 0.08,
             "scope": [
               "hash-count-error",
               "byte-count-error",
@@ -4863,7 +4944,7 @@
       "profile": "tabular-data-resource",
       "validation": {
         "version": "4.16.6",
-        "time": 0.035,
+        "time": 0.04,
         "errors": [],
         "tasks": [
           {
@@ -4939,13 +5020,13 @@
               "hashing": "md5",
               "compression": "gz",
               "stats": {
-                "hash": "634a6e6c12020e619ca47d71b23aa0dc",
-                "bytes": 2068,
+                "hash": "7e10d773705d843434516723cc49deae",
+                "bytes": 3716,
                 "fields": 4,
-                "rows": 76
+                "rows": 198
               }
             },
-            "time": 0.035,
+            "time": 0.04,
             "scope": [
               "hash-count-error",
               "byte-count-error",
@@ -5043,7 +5124,7 @@
       "profile": "tabular-data-resource",
       "validation": {
         "version": "4.16.6",
-        "time": 0.069,
+        "time": 0.074,
         "errors": [],
         "tasks": [
           {
@@ -5107,13 +5188,13 @@
               "hashing": "md5",
               "compression": "gz",
               "stats": {
-                "hash": "60f3b53d9de4a38fa9f7be7a57c01902",
-                "bytes": 23367,
+                "hash": "3c56708d44953201db52fc5a3b6afaec",
+                "bytes": 23543,
                 "fields": 3,
-                "rows": 1287
+                "rows": 1286
               }
             },
-            "time": 0.069,
+            "time": 0.074,
             "scope": [
               "hash-count-error",
               "byte-count-error",
@@ -5299,7 +5380,7 @@
       "profile": "tabular-data-resource",
       "validation": {
         "version": "4.16.6",
-        "time": 0.048,
+        "time": 0.046,
         "errors": [],
         "tasks": [
           {
@@ -5454,7 +5535,7 @@
                 "rows": 107
               }
             },
-            "time": 0.048,
+            "time": 0.046,
             "scope": [
               "hash-count-error",
               "byte-count-error",
