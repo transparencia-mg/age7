@@ -1,6 +1,6 @@
 {
   "version": "4.16.6",
-  "time": 1.878,
+  "time": 1.988,
   "errors": [],
   "tasks": [
     {
@@ -179,10 +179,10 @@
           "hash": "3b15cebadf4d11105c2bc8a48a50740c",
           "bytes": 10438,
           "fields": 7,
-          "rows": 0
+          "rows": 1000
         }
       },
-      "time": 1.878,
+      "time": 1.988,
       "scope": [
         "hash-count-error",
         "byte-count-error",
@@ -203,7 +203,7 @@
         "constraint-error",
         "unique-error"
       ],
-      "partial": true,
+      "partial": false,
       "errors": [
         {
           "cells": [
@@ -5165,28 +5165,6 @@
             "id_item",
             "dotacao_orcamentaria"
           ],
-          "rowNumber": 226,
-          "rowPosition": 227,
-          "code": "foreign-key-error",
-          "name": "ForeignKey Error",
-          "tags": [
-            "#table",
-            "#row"
-          ],
-          "note": "not found in the lookup table",
-          "message": "Row at position \"227\" violates the foreign key: not found in the lookup table",
-          "description": "Values in the foreign key fields should exist in the reference table"
-        },
-        {
-          "cells": [
-            "id_processo",
-            "id_empenho",
-            "id_programa",
-            "id_acao",
-            "id_elemento",
-            "id_item",
-            "dotacao_orcamentaria"
-          ],
           "rowNumber": 227,
           "rowPosition": 228,
           "code": "foreign-key-error",
@@ -6715,28 +6693,6 @@
           ],
           "note": "not found in the lookup table",
           "message": "Row at position \"297\" violates the foreign key: not found in the lookup table",
-          "description": "Values in the foreign key fields should exist in the reference table"
-        },
-        {
-          "cells": [
-            "id_processo",
-            "id_empenho",
-            "id_programa",
-            "id_acao",
-            "id_elemento",
-            "id_item",
-            "dotacao_orcamentaria"
-          ],
-          "rowNumber": 297,
-          "rowPosition": 298,
-          "code": "foreign-key-error",
-          "name": "ForeignKey Error",
-          "tags": [
-            "#table",
-            "#row"
-          ],
-          "note": "not found in the lookup table",
-          "message": "Row at position \"298\" violates the foreign key: not found in the lookup table",
           "description": "Values in the foreign key fields should exist in the reference table"
         },
         {
@@ -9147,50 +9103,6 @@
             "id_item",
             "dotacao_orcamentaria"
           ],
-          "rowNumber": 407,
-          "rowPosition": 408,
-          "code": "foreign-key-error",
-          "name": "ForeignKey Error",
-          "tags": [
-            "#table",
-            "#row"
-          ],
-          "note": "not found in the lookup table",
-          "message": "Row at position \"408\" violates the foreign key: not found in the lookup table",
-          "description": "Values in the foreign key fields should exist in the reference table"
-        },
-        {
-          "cells": [
-            "id_processo",
-            "id_empenho",
-            "id_programa",
-            "id_acao",
-            "id_elemento",
-            "id_item",
-            "dotacao_orcamentaria"
-          ],
-          "rowNumber": 408,
-          "rowPosition": 409,
-          "code": "foreign-key-error",
-          "name": "ForeignKey Error",
-          "tags": [
-            "#table",
-            "#row"
-          ],
-          "note": "not found in the lookup table",
-          "message": "Row at position \"409\" violates the foreign key: not found in the lookup table",
-          "description": "Values in the foreign key fields should exist in the reference table"
-        },
-        {
-          "cells": [
-            "id_processo",
-            "id_empenho",
-            "id_programa",
-            "id_acao",
-            "id_elemento",
-            "id_item",
-            "dotacao_orcamentaria"
-          ],
           "rowNumber": 409,
           "rowPosition": 410,
           "code": "foreign-key-error",
@@ -11511,28 +11423,6 @@
           ],
           "note": "not found in the lookup table",
           "message": "Row at position \"515\" violates the foreign key: not found in the lookup table",
-          "description": "Values in the foreign key fields should exist in the reference table"
-        },
-        {
-          "cells": [
-            "id_processo",
-            "id_empenho",
-            "id_programa",
-            "id_acao",
-            "id_elemento",
-            "id_item",
-            "dotacao_orcamentaria"
-          ],
-          "rowNumber": 515,
-          "rowPosition": 516,
-          "code": "foreign-key-error",
-          "name": "ForeignKey Error",
-          "tags": [
-            "#table",
-            "#row"
-          ],
-          "note": "not found in the lookup table",
-          "message": "Row at position \"516\" violates the foreign key: not found in the lookup table",
           "description": "Values in the foreign key fields should exist in the reference table"
         },
         {
@@ -14251,72 +14141,6 @@
             "id_item",
             "dotacao_orcamentaria"
           ],
-          "rowNumber": 639,
-          "rowPosition": 640,
-          "code": "foreign-key-error",
-          "name": "ForeignKey Error",
-          "tags": [
-            "#table",
-            "#row"
-          ],
-          "note": "not found in the lookup table",
-          "message": "Row at position \"640\" violates the foreign key: not found in the lookup table",
-          "description": "Values in the foreign key fields should exist in the reference table"
-        },
-        {
-          "cells": [
-            "id_processo",
-            "id_empenho",
-            "id_programa",
-            "id_acao",
-            "id_elemento",
-            "id_item",
-            "dotacao_orcamentaria"
-          ],
-          "rowNumber": 640,
-          "rowPosition": 641,
-          "code": "foreign-key-error",
-          "name": "ForeignKey Error",
-          "tags": [
-            "#table",
-            "#row"
-          ],
-          "note": "not found in the lookup table",
-          "message": "Row at position \"641\" violates the foreign key: not found in the lookup table",
-          "description": "Values in the foreign key fields should exist in the reference table"
-        },
-        {
-          "cells": [
-            "id_processo",
-            "id_empenho",
-            "id_programa",
-            "id_acao",
-            "id_elemento",
-            "id_item",
-            "dotacao_orcamentaria"
-          ],
-          "rowNumber": 641,
-          "rowPosition": 642,
-          "code": "foreign-key-error",
-          "name": "ForeignKey Error",
-          "tags": [
-            "#table",
-            "#row"
-          ],
-          "note": "not found in the lookup table",
-          "message": "Row at position \"642\" violates the foreign key: not found in the lookup table",
-          "description": "Values in the foreign key fields should exist in the reference table"
-        },
-        {
-          "cells": [
-            "id_processo",
-            "id_empenho",
-            "id_programa",
-            "id_acao",
-            "id_elemento",
-            "id_item",
-            "dotacao_orcamentaria"
-          ],
           "rowNumber": 642,
           "rowPosition": 643,
           "code": "foreign-key-error",
@@ -15097,28 +14921,6 @@
           ],
           "note": "not found in the lookup table",
           "message": "Row at position \"678\" violates the foreign key: not found in the lookup table",
-          "description": "Values in the foreign key fields should exist in the reference table"
-        },
-        {
-          "cells": [
-            "id_processo",
-            "id_empenho",
-            "id_programa",
-            "id_acao",
-            "id_elemento",
-            "id_item",
-            "dotacao_orcamentaria"
-          ],
-          "rowNumber": 678,
-          "rowPosition": 679,
-          "code": "foreign-key-error",
-          "name": "ForeignKey Error",
-          "tags": [
-            "#table",
-            "#row"
-          ],
-          "note": "not found in the lookup table",
-          "message": "Row at position \"679\" violates the foreign key: not found in the lookup table",
           "description": "Values in the foreign key fields should exist in the reference table"
         },
         {
@@ -17639,28 +17441,6 @@
             "id_item",
             "dotacao_orcamentaria"
           ],
-          "rowNumber": 793,
-          "rowPosition": 794,
-          "code": "foreign-key-error",
-          "name": "ForeignKey Error",
-          "tags": [
-            "#table",
-            "#row"
-          ],
-          "note": "not found in the lookup table",
-          "message": "Row at position \"794\" violates the foreign key: not found in the lookup table",
-          "description": "Values in the foreign key fields should exist in the reference table"
-        },
-        {
-          "cells": [
-            "id_processo",
-            "id_empenho",
-            "id_programa",
-            "id_acao",
-            "id_elemento",
-            "id_item",
-            "dotacao_orcamentaria"
-          ],
           "rowNumber": 794,
           "rowPosition": 795,
           "code": "foreign-key-error",
@@ -19651,50 +19431,6 @@
           ],
           "note": "not found in the lookup table",
           "message": "Row at position \"885\" violates the foreign key: not found in the lookup table",
-          "description": "Values in the foreign key fields should exist in the reference table"
-        },
-        {
-          "cells": [
-            "id_processo",
-            "id_empenho",
-            "id_programa",
-            "id_acao",
-            "id_elemento",
-            "id_item",
-            "dotacao_orcamentaria"
-          ],
-          "rowNumber": 885,
-          "rowPosition": 886,
-          "code": "foreign-key-error",
-          "name": "ForeignKey Error",
-          "tags": [
-            "#table",
-            "#row"
-          ],
-          "note": "not found in the lookup table",
-          "message": "Row at position \"886\" violates the foreign key: not found in the lookup table",
-          "description": "Values in the foreign key fields should exist in the reference table"
-        },
-        {
-          "cells": [
-            "id_processo",
-            "id_empenho",
-            "id_programa",
-            "id_acao",
-            "id_elemento",
-            "id_item",
-            "dotacao_orcamentaria"
-          ],
-          "rowNumber": 886,
-          "rowPosition": 887,
-          "code": "foreign-key-error",
-          "name": "ForeignKey Error",
-          "tags": [
-            "#table",
-            "#row"
-          ],
-          "note": "not found in the lookup table",
-          "message": "Row at position \"887\" violates the foreign key: not found in the lookup table",
           "description": "Values in the foreign key fields should exist in the reference table"
         },
         {
@@ -22207,13 +21943,13 @@
         }
       ],
       "stats": {
-        "errors": 1000
+        "errors": 988
       },
       "valid": false
     }
   ],
   "stats": {
-    "errors": 1000,
+    "errors": 988,
     "tasks": 1
   },
   "valid": false
